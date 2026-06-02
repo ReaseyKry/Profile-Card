@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My profile card</title>
+
+<style>
+    body{
+        background-color: #c2ebc6;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .profilecard{
+        background-color:white;
+        width: 320px;
+        padding: 36px;
+        border-radius: 20px;
+        box-shadow: 0 4px 8px rgb(91, 128, 84);
+    }
+
+    .circle{
+        background-color: #72d97b;
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        margin: auto;
+        display: flex;
+        justify-content:space-around;    
+        place-items: center;
+    }
+h1{
+    font-size: 28px;
+    margin: 20px;
+}
+
+h2{
+    font-size: 40px;
+    margin: 20px;
+    text-align: center;
+    color:white;
+}
+
+.job-title{
+    color: #35ea44;
+    font-size: 18px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 35px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover{
+    background-color: #72d97b;
+    transform: translateY(-2px);
+}
+
+
+</style>
+
+</head>
+<body>
+<div class="profilecard">
+    <div class="circle">
+        <h2>RK</h2>
+    </div>
+    <h1> Reasey Kry </h1>
+    <p class="job-title">Frontend Student </p>
+    <p class="bio">learning how to build clean, responsive websites with HTML and CSS.</p>
+    <button>View profile</button>
+</div>
+    
+</body>
+</html>
